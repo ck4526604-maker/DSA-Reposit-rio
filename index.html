@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA - Relatório de Orientação para Novos Funcionários</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a1a1a, #4a0000);
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 3px solid #8b0000;
+        }
+        
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #ff3333;
+            letter-spacing: 4px;
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+            padding: 20px;
+        }
+        
+        .login-screen {
+            background-color: #1f1f1f;
+            border: 2px solid #8b0000;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 50px;
+            box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
+        }
+        
+        .login-screen h1 {
+            color: #ff6666;
+        }
+        
+        input[type="password"] {
+            padding: 12px;
+            font-size: 1.1em;
+            width: 250px;
+            background-color: #333;
+            border: 1px solid #666;
+            color: #fff;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+        
+        button {
+            padding: 12px 30px;
+            font-size: 1.1em;
+            background-color: #8b0000;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #b30000;
+        }
+        
+        .content {
+            display: none;
+            background-color: #1f1f1f;
+            border: 2px solid #8b0000;
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 20px;
+        }
+        
+        h1, h2, h3 {
+            color: #ff6666;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        li {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        li:before {
+            content: "•";
+            color: #ff3333;
+            position: absolute;
+            left: 0;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #444;
+            padding-bottom: 25px;
+        }
+        
+        .warning {
+            background-color: #330000;
+            border-left: 5px solid #ff0000;
+            padding: 15px;
+            margin: 20px 0;
+            color: #ffcccc;
+        }
+        
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">DSA</div>
+        <p style="color: #aaa; margin: 5px 0 0 0;">Departamento de Segurança de Anomalias</p>
+    </header>
+
+    <div class="container">
+        <!-- Login Screen -->
+        <div id="login-screen" class="login-screen">
+            <h1>Acesso Restrito</h1>
+            <p>Insira a chave de acesso para visualizar o relatório interno.</p>
+            <input type="password" id="access-key" placeholder="Chave de Acesso">
+            <br>
+            <button onclick="checkAccess()">Entrar</button>
+            <p id="error-msg" style="color: #ff6666; margin-top: 15px; display: none;">Chave de acesso inválida.</p>
+        </div>
+
+        <!-- Main Content -->
+        <div id="main-content" class="content">
+            <h1>Associação DSA - Relatório de Orientação para Novos Funcionários</h1>
+            <p><strong>Documento Interno Classificado - Uso Exclusivo de Pessoal Autorizado</strong></p>
+            
+            <div class="section">
+                <h2>Superiores Principais</h2>
+                <ul>
+                    <li><strong>Chefe da segurança:</strong> Jackson Carter</li>
+                    <li><strong>Pesquisadora chefe:</strong> Madeline White</li>
+                    <li><strong>Diretor chefe:</strong> Tyler Jones</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Cargos</h2>
+                <h3>Chefe de instalação</h3>
+                <p>Comanda a sua instalação designada.</p>
+                
+                <h3>Cientista</h3>
+                <p>Gerencia as pesquisas com as anomalias.</p>
+                <ul>
+                    <li><strong>Pesquisador chefe:</strong> Comanda os outros cientistas</li>
+                    <li><strong>Pesquisador sênior:</strong> Faz as pesquisas e testes</li>
+                    <li><strong>Auxiliar de pesquisador:</strong> Ajuda o pesquisador</li>
+                </ul>
+                
+                <h3>Agente</h3>
+                <p>Captura as anomalias e protege o campo.</p>
+                <ul>
+                    <li><strong>Chefe da segurança:</strong> Comanda os outros guardas</li>
+                    <li><strong>Agentes táticos:</strong> Prendem anomalias</li>
+                    <li><strong>Guardas:</strong> Escoltam e protegem a maioria dos funcionários</li>
+                </ul>
+                
+                <h3>Cobaia</h3>
+                <p>São utilizados como cobaias em testes com anomalias.</p>
+                <ul>
+                    <li><strong>Cobaia voluntária:</strong> São cobaias por vontade própria</li>
+                    <li><strong>Cobaia involuntária:</strong> Criminosos forçados a serem cobaias</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Credenciais de Acesso</h2>
+                <h3>Acesso Classe A</h3>
+                <ul>
+                    <li>Permite a entrada em qualquer zona, sala ou câmara de contenção da instalação</li>
+                    <li>Pessoas com acesso: Chefes de instalação; Chefes da segurança; Chefes de pesquisa (deve estar acompanhado por agentes táticos)</li>
+                </ul>
+                
+                <h3>Acesso Classe B</h3>
+                <ul>
+                    <li>Permite a entrada em zonas amarelas, laboratórios de pesquisa, áreas coletivas e câmaras de contenção de anomalias até classe OBLIQUO</li>
+                    <li>Pessoas com acesso: Agentes táticos; Pesquisadores sênior</li>
+                </ul>
+                
+                <h3>Acesso Classe C</h3>
+                <ul>
+                    <li>Permite a entrada em zonas amarelas, áreas coletivas e câmaras de contenção de anomalias classe SEGURA</li>
+                    <li>Pessoas com acesso: Auxiliares de pesquisa; Guardas</li>
+                </ul>
+                
+                <h3>Acesso Classe D</h3>
+                <ul>
+                    <li>Permite a entrada somente em áreas coletivas</li>
+                    <li>Pessoas com acesso: Cobaias (devem estar sempre acompanhados)</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Classes de Anomalias</h2>
+                <h3>Classe RUÍNA</h3>
+                <ul>
+                    <li>Anomalias quase impossíveis de serem contidas</li>
+                    <li>Grande dificuldade de criar câmaras de contenção</li>
+                    <li>Às vezes fugindo após serem contidos</li>
+                    <li>Devem ser vigiados constantemente</li>
+                    <li>Todos estão contidos em zonas vermelhas</li>
+                </ul>
+                
+                <h3>Classe OBLIQUO</h3>
+                <ul>
+                    <li>Grande tempo necessário para criar câmaras de contenção</li>
+                    <li>Dificuldade moderada de serem contidos</li>
+                    <li>É necessário tomar bastante cuidado com tais anomalias</li>
+                </ul>
+                
+                <h3>Classe SEGURA</h3>
+                <ul>
+                    <li>Anomalias que podem ser facilmente contidas</li>
+                    <li>Não necessita de muito tempo para criar câmaras de contenção</li>
+                    <li>Não é necessário monitoramento constante de tais anomalias</li>
+                    <li>Câmaras de contenção relativamente simples</li>
+                </ul>
+            </div>
+            
+            <div class="warning">
+                <strong>AVISO:</strong> Qualquer violação de protocolos de segurança ou divulgação não autorizada de informações contidas neste documento resultará em medidas disciplinares severas, incluindo possível reclassificação para Classe D.
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Associação DSA - Todos os direitos reservados | Documento Confidencial
+    </footer>
+
+    <script>
+        function checkAccess() {
+            const key = document.getElementById('access-key').value;
+            const errorMsg = document.getElementById('error-msg');
+            
+            if (key === '2602') {
+                document.getElementById('login-screen').style.display = 'none';
+                document.getElementById('main-content').style.display = 'block';
+            } else {
+                errorMsg.style.display = 'block';
+                document.getElementById('access-key').value = '';
+                setTimeout(() => {
+                    errorMsg.style.display = 'none';
+                }, 3000);
+            }
+        }
+        
+        // Allow Enter key
+        document.getElementById('access-key').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                checkAccess();
+            }
+        });
+    </script>
+</body>
+</html>
